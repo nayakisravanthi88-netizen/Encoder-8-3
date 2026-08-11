@@ -31,3 +31,7 @@ Compile both files using ModelSim, Vivado Simulator, or Icarus Verilog and run t
 
 ## License
 MIT License
+
+Author 
+
+Sravanthi 
